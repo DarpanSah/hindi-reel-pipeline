@@ -1,0 +1,7 @@
+out/
+node_modules/
+cues.js
+premix.wav
+*.mp4
+*.wav
+__pycache__/
